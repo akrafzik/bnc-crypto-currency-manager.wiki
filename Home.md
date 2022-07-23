@@ -1,0 +1,30 @@
+## Development Objectives
+- [ ] Setup template
+- [ ] Create basic landing page
+    - [ ] About
+    - [ ] Github
+- [ ] Set headers with Login button to manager.
+- [ ] Login/Register page.
+    - [ ] Email and password
+    - [ ] JWT
+    - [ ] Gmail integration
+    - [ ] Tests
+- [ ] Configurations page to setup api keys and environment.
+- [ ] Dashboard page with current wallet position, coins qty, amount, 24hrs variation.
+    - [ ] Spot
+    - [ ] Futures
+- [ ] Email notification based on configurable rules.
+- [ ] Support to at least 3 languages.
+    - [ ] English (Base)
+    - [ ] Portuguese (Brazil)
+    - [ ] German
+- [ ] Crypto Market Trend evaluator.
+- [ ] Bot to set grid strategy.
+    - [ ] Spot - BTC/USD
+    - [ ] Spot - Any
+    - [ ] Futures - BTC/USD
+    - [ ] Futures - Any
+- [ ] Online Logging 
+- [ ] Deployment
+    - [ ] Set cloud provider
+    - [ ] Docker files
